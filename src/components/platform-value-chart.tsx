@@ -141,7 +141,7 @@ export function PlatformValueChart() {
           <div className="flex gap-1.5 mt-2 pr-12">
             {barGroups.map((group, i) => (
               <div key={i} className="flex-1 flex gap-1">
-                {group.bars.map((bar, j) => (
+                {group.bars.map((_, j) => (
                   <div key={j} className="flex-1 flex justify-center">
                     {group.hasAvatars && (
                       <div className={`w-3 h-3 rounded-full ${
