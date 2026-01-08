@@ -14,7 +14,7 @@ export default function App() {
         <RevenueSection />
         <UserPerformance />
 
-        <div className="grid grid-cols-[1fr_1fr_1.5fr] gap-4">
+        <div className="grid grid-cols-[1fr_1fr_1.5fr] gap-4 items-start">
           <PlatformList />
           <DealsChart />
           <DataTable />

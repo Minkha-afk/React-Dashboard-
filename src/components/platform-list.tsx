@@ -33,9 +33,9 @@ export function PlatformList() {
       </div>
 
       {/* Platform Items */}
-      <div className="space-y-3">
+      <div className="space-y-2">
         {platforms.map((platform, i) => (
-          <div key={i} className="flex items-center gap-3">
+          <div key={i} className="flex items-center gap-3 p-3 border border-zinc-200 rounded-lg hover:border-zinc-300 hover:bg-zinc-50 transition-colors">
             <div className="w-8 h-8 flex items-center justify-center">
               {platform.icon === "dribbble" && (
                 <div className="w-8 h-8 rounded-full bg-[#ea4c89] flex items-center justify-center">

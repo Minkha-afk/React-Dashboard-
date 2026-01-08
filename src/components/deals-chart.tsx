@@ -31,9 +31,9 @@ export function DealsChart() {
         </button>
       </div>
 
-      <div className="relative w-full" style={{ height: "180px" }}>
+      <div className="relative w-full" style={{ height: "220px" }}>
         {/* Bar Chart - Properly sized gray bars */}
-        <div className="absolute bottom-6 left-0 right-0 h-32 flex items-end justify-between gap-1 px-1">
+        <div className="absolute bottom-4 left-0 right-0 h-32 flex items-end justify-between gap-1 px-1">
           {bars.map((bar, i) => (
             <div
               key={i}
@@ -98,7 +98,7 @@ export function DealsChart() {
       </div>
 
       {/* Footer Label */}
-      <div className="text-center mt-2">
+      <div className="text-center mt-1">
         <div className="text-xs text-zinc-500">Deals amount</div>
         <button className="text-xs text-zinc-400 flex items-center gap-1 justify-center mx-auto hover:text-zinc-500">
           by referrer category
